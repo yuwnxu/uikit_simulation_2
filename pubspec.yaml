@@ -1,0 +1,53 @@
+name: uikit_2
+description: "uikit"
+version: 0.0.1
+homepage:
+
+environment:
+  sdk: ^3.13.7
+  flutter: ">=1.17.0"
+
+dependencies:
+  expandable_page_view: ^1.3.1
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.5.1
+  logger: ^2.8.0
+  vize: ^1.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+
+flutter:
+  assets:
+    - assets/
+  uses-material-design: true
+
+  fonts:
+    - family: Public Sans
+      fonts:
+        - asset: lib/fonts/PublicSans-SemiBold.ttf
+          weight: 600
+        - asset: lib/fonts/PublicSans-ExtraBold.ttf
+          weight: 800
+        - asset: lib/fonts/PublicSans-Regular.ttf
+          weight: 400
+        - asset: lib/fonts/PublicSans-Medium.ttf
+          weight: 500
+        - asset: lib/fonts/PublicSans-Bold.ttf
+          weight: 700
+
+    - family: Poppins
+      fonts:
+        - asset: lib/fonts/Poppins-Regular.ttf
+          weight: 400
+        - asset: lib/fonts/Poppins-Bold.ttf
+          weight: 700
+
+    - family: Roboto
+      fonts:
+        - asset: lib/fonts/RobotoFlex-VariableFont_GRAD,XOPQ,XTRA,YOPQ,YTAS,YTDE,YTFI,YTLC,YTUC,opsz,slnt,wdth,wght.ttf
+          weight: 800
