@@ -30,6 +30,12 @@ class _CustomSheetState extends State<CustomSheet> with Logg<CustomSheet> {
 
   @override
   Widget build(BuildContext context) {
-    return ListView.builder(shrinkWrap: true, itemCount: widget.items.length, itemBuilder: (context, index) => item(widget.items[index]));
+    return Container(
+      decoration: BoxDecoration(
+        color: r_white,
+        borderRadius: BorderRadius.vertical(top: Radius.circular(10)),
+      ),
+      child: ListView.builder(shrinkWrap: true, itemCount: widget.items.length, itemBuilder: (context, index) => item(widget.items[index])),
+    );
   }
 }
